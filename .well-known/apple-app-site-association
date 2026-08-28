@@ -1,0 +1,20 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "WMUXN7DK2R.com.thrivefitness.flexfit.dev",
+          "WMUXN7DK2R.com.thrivefitness.flexfit.stg",
+          "WMUXN7DK2R.com.thrivefitness.flexfit"
+        ],
+        "components": [
+          {
+            "/": "/*",
+            "comment": "Dedicated link host - every path opens in the FLEX app."
+          }
+        ]
+      }
+    ]
+  }
+}
